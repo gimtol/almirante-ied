@@ -1,0 +1,131 @@
+/* ============================
+   ESTILO MINIMALISTA GENERAL
+=============================*/
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ============================
+           ENCABEZADO
+=============================*/
+header {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    background: #fff;
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    max-width: 85px;
+}
+
+.header-text h1 {
+    font-size: 1.6em;
+    margin: 0;
+    color: #333;
+    font-weight: 600;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #0073e6;
+}
+
+/* ============================
+          CONTENIDO
+=============================*/
+h2 {
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #333;
+}
+
+.content {
+    background: #fafafa;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    border: 1px solid #eee;
+}
+
+p strong {
+    color: #000;
+}
+
+/* ============================
+     PREVISUALIZACIÓN DE PDF
+=============================*/
+.doc-preview {
+    margin-top: 30px;
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #e5e5e5;
+}
+
+.doc-preview h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2em;
+}
+
+iframe {
+    width: 100%;
+    height: 500px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.doc-preview a {
+    text-decoration: none;
+    color: #0073e6;
+    font-size: 0.95em;
+    margin-right: 15px;
+}
+
+/* ============================
+        PIE DE PÁGINA
+=============================*/
+footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.85em;
+    color: #555;
+}
+
+footer img {
+    max-width: 70px;
+    opacity: 0.85;
+}
